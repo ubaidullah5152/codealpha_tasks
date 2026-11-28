@@ -1,3 +1,0 @@
-streamlit>=1.40
-deep-translator>=1.11
-gTTS>=2.5
